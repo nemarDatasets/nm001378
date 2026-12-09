@@ -1,0 +1,38 @@
+{
+  "onset": {
+    "Description": "Time of the event from the start of the recording",
+    "Units": "s"
+  },
+  "duration": {
+    "Description": "Duration of the event as stored in the Curry event file (0 for point events)",
+    "Units": "s"
+  },
+  "trial_type": {
+    "Description": "Event code exactly as stored in the Curry .ceo event file (same as value)",
+    "Levels": {
+      "1": "S1, 'Start of ABT' (Yu et al. 2022, Sci Data (doi:10.1038/s41597-022-01575-0), Fig. 2 'Triggers in EEG and ET data of the alertness behavior task (ABT)')",
+      "3": "not documented upstream",
+      "5": "S5, 'Normal Jump' (Yu et al. 2022, Sci Data (doi:10.1038/s41597-022-01575-0), Fig. 2 'Triggers in EEG and ET data of the alertness behavior task (ABT)')",
+      "7": "S7, 'Double Jump' (Yu et al. 2022, Sci Data (doi:10.1038/s41597-022-01575-0), Fig. 2 'Triggers in EEG and ET data of the alertness behavior task (ABT)')",
+      "9": "S9, 'Response' (Yu et al. 2022, Sci Data (doi:10.1038/s41597-022-01575-0), Fig. 2 'Triggers in EEG and ET data of the alertness behavior task (ABT)')",
+      "10": "S10, 'End of ABT' (Yu et al. 2022, Sci Data (doi:10.1038/s41597-022-01575-0), Fig. 2 'Triggers in EEG and ET data of the alertness behavior task (ABT)')",
+      "700010": "Not listed in the paper's trigger tables; the Curry event file stores the remark 'Impedance Check' with this event"
+    }
+  },
+  "value": {
+    "Description": "Event code exactly as stored in the Curry .ceo event file",
+    "Levels": {
+      "1": "S1, 'Start of ABT' (Yu et al. 2022, Sci Data (doi:10.1038/s41597-022-01575-0), Fig. 2 'Triggers in EEG and ET data of the alertness behavior task (ABT)')",
+      "3": "not documented upstream",
+      "5": "S5, 'Normal Jump' (Yu et al. 2022, Sci Data (doi:10.1038/s41597-022-01575-0), Fig. 2 'Triggers in EEG and ET data of the alertness behavior task (ABT)')",
+      "7": "S7, 'Double Jump' (Yu et al. 2022, Sci Data (doi:10.1038/s41597-022-01575-0), Fig. 2 'Triggers in EEG and ET data of the alertness behavior task (ABT)')",
+      "9": "S9, 'Response' (Yu et al. 2022, Sci Data (doi:10.1038/s41597-022-01575-0), Fig. 2 'Triggers in EEG and ET data of the alertness behavior task (ABT)')",
+      "10": "S10, 'End of ABT' (Yu et al. 2022, Sci Data (doi:10.1038/s41597-022-01575-0), Fig. 2 'Triggers in EEG and ET data of the alertness behavior task (ABT)')",
+      "700010": "Not listed in the paper's trigger tables; the Curry event file stores the remark 'Impedance Check' with this event"
+    },
+    "Source": "Codes as stored in the Curry .ceo files; meanings from Fig. 2 (ABT) and Table 2 (CCT) of doi:10.1038/s41597-022-01575-0"
+  },
+  "sample": {
+    "Description": "Sample index of the event onset (0-based)"
+  }
+}

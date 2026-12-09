@@ -1,0 +1,12 @@
+{
+  "participant_id": {
+    "Description": "Upstream participant id 'SubNNN' (from the zip/folder and file names) without the 'Sub' prefix"
+  },
+  "group": {
+    "Description": "Upstream zip/folder name prefix ('Athlete_SubNNN' or 'Control_SubNNN'). The paper: 'Each of 31athletes named ‘Athlete_Sub301’, ‘Athlete_Sub502’, etc. and each of 43 controls named ‘Control_Sub001’, ‘Control_Sub701’, etc.'",
+    "Levels": {
+      "athlete": "professional shooting, archery or modern pentathlon athlete (upstream prefix 'Athlete')",
+      "control": "college student with no history of professional sports training (upstream prefix 'Control')"
+    }
+  }
+}

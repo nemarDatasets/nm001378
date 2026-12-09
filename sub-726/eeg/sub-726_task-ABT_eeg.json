@@ -1,0 +1,22 @@
+{
+  "TaskName": "ABT",
+  "Manufacturer": "Neuroscan",
+  "PowerLineFrequency": "n/a",
+  "SamplingFrequency": 1000.0,
+  "SoftwareFilters": "n/a",
+  "RecordingDuration": 633.699,
+  "RecordingType": "continuous",
+  "EEGReference": "Cz",
+  "EEGGround": "midway between Fz and Fpz",
+  "EEGPlacementScheme": "extended 10-20 system",
+  "EEGChannelCount": 64,
+  "EOGChannelCount": 2,
+  "ECGChannelCount": 0,
+  "EMGChannelCount": 0,
+  "MiscChannelCount": 0,
+  "TriggerChannelCount": 1,
+  "ManufacturersModelName": "SynAmps2",
+  "SoftwareVersions": "Curry 8.0",
+  "CapManufacturer": "Neuroscan",
+  "TaskDescription": "Alertness Behavior Task (ABT), 10 minutes, adapted from the Mackworth Clock Test: sixty dots on an invisible circle turn red in clockwise order; in randomly selected 10% of the cases the red dot makes a double jump and participants press the space key (paper, Experiment 1)."
+}

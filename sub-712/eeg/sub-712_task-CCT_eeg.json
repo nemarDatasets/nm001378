@@ -1,0 +1,22 @@
+{
+  "TaskName": "CCT",
+  "Manufacturer": "Neuroscan",
+  "PowerLineFrequency": "n/a",
+  "SamplingFrequency": 1000.0,
+  "SoftwareFilters": "n/a",
+  "RecordingDuration": 4605.099,
+  "RecordingType": "continuous",
+  "EEGReference": "Cz",
+  "EEGGround": "midway between Fz and Fpz",
+  "EEGPlacementScheme": "extended 10-20 system",
+  "EEGChannelCount": 64,
+  "EOGChannelCount": 2,
+  "ECGChannelCount": 0,
+  "EMGChannelCount": 0,
+  "MiscChannelCount": 0,
+  "TriggerChannelCount": 1,
+  "ManufacturersModelName": "SynAmps2",
+  "SoftwareVersions": "Curry 8.0",
+  "CapManufacturer": "Neuroscan",
+  "TaskDescription": "Concentration Cognitive Task (CCT, 70-90 minutes) with five sessions in one continuous recording: resting states (eye closed, eye open), baseline focus (BST, BCT), interventions (meditation training, Schulte grid training), concentration task without and with visual or music distractors (performed once after each intervention), and resting states again (paper, Experiment 2)."
+}

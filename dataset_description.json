@@ -1,0 +1,409 @@
+{
+  "Name": "Raw EEG from a simultaneous EEG and eye-tracking study of 31 elite athletes and 43 college students during alertness and concentration tasks (eye-tracking files not included)",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "raw",
+  "License": "CC0-1.0",
+  "Authors": [
+    "Yuguo Yu",
+    "Xinzhen Pei",
+    "Guiying Xu",
+    "Yunhui Zhou",
+    "Luna Tao",
+    "Xiaozhu Cui",
+    "Zhenyu Wang",
+    "Bingru Xu",
+    "An-Li Wang",
+    "Xi Zhao",
+    "Haijun Dong",
+    "Yan An",
+    "Yang Cao",
+    "Ruxue Li",
+    "Honglin Hu"
+  ],
+  "HowToAcknowledge": "Please cite the source collection (Yu et al., 2022, figshare, https://doi.org/10.6084/m9.figshare.c.5740424.v1) and its paper (https://doi.org/10.1038/s41597-022-01575-0).",
+  "ReferencesAndLinks": [
+    "https://doi.org/10.1038/s41597-022-01575-0",
+    "https://doi.org/10.6084/m9.figshare.c.5740424.v1"
+  ],
+  "EthicsApprovals": [
+    "The study protocol was approved by the Ethics Committee of the School of Life Sciences, Fudan University."
+  ],
+  "SourceDatasets": [
+    {
+      "DOI": "10.6084/m9.figshare.c.5740424.v1",
+      "URL": "https://doi.org/10.6084/m9.figshare.c.5740424.v1",
+      "Version": "1"
+    },
+    {
+      "DOI": "10.6084/m9.figshare.17135072.v1",
+      "URL": "https://doi.org/10.6084/m9.figshare.17135072.v1",
+      "Version": "1"
+    },
+    {
+      "DOI": "10.6084/m9.figshare.17135186.v1",
+      "URL": "https://doi.org/10.6084/m9.figshare.17135186.v1",
+      "Version": "1"
+    },
+    {
+      "DOI": "10.6084/m9.figshare.17135537.v1",
+      "URL": "https://doi.org/10.6084/m9.figshare.17135537.v1",
+      "Version": "1"
+    },
+    {
+      "DOI": "10.6084/m9.figshare.17135906.v1",
+      "URL": "https://doi.org/10.6084/m9.figshare.17135906.v1",
+      "Version": "1"
+    },
+    {
+      "DOI": "10.6084/m9.figshare.17139446.v1",
+      "URL": "https://doi.org/10.6084/m9.figshare.17139446.v1",
+      "Version": "1"
+    },
+    {
+      "DOI": "10.6084/m9.figshare.17139455.v1",
+      "URL": "https://doi.org/10.6084/m9.figshare.17139455.v1",
+      "Version": "1"
+    },
+    {
+      "DOI": "10.6084/m9.figshare.17139464.v1",
+      "URL": "https://doi.org/10.6084/m9.figshare.17139464.v1",
+      "Version": "1"
+    },
+    {
+      "DOI": "10.6084/m9.figshare.17139467.v1",
+      "URL": "https://doi.org/10.6084/m9.figshare.17139467.v1",
+      "Version": "1"
+    },
+    {
+      "DOI": "10.6084/m9.figshare.17139491.v1",
+      "URL": "https://doi.org/10.6084/m9.figshare.17139491.v1",
+      "Version": "1"
+    },
+    {
+      "DOI": "10.6084/m9.figshare.17139494.v1",
+      "URL": "https://doi.org/10.6084/m9.figshare.17139494.v1",
+      "Version": "1"
+    },
+    {
+      "DOI": "10.6084/m9.figshare.17139497.v1",
+      "URL": "https://doi.org/10.6084/m9.figshare.17139497.v1",
+      "Version": "1"
+    },
+    {
+      "DOI": "10.6084/m9.figshare.17139500.v1",
+      "URL": "https://doi.org/10.6084/m9.figshare.17139500.v1",
+      "Version": "1"
+    },
+    {
+      "DOI": "10.6084/m9.figshare.17139503.v1",
+      "URL": "https://doi.org/10.6084/m9.figshare.17139503.v1",
+      "Version": "1"
+    },
+    {
+      "DOI": "10.6084/m9.figshare.17139506.v1",
+      "URL": "https://doi.org/10.6084/m9.figshare.17139506.v1",
+      "Version": "1"
+    },
+    {
+      "DOI": "10.6084/m9.figshare.17139509.v1",
+      "URL": "https://doi.org/10.6084/m9.figshare.17139509.v1",
+      "Version": "1"
+    },
+    {
+      "DOI": "10.6084/m9.figshare.17139512.v1",
+      "URL": "https://doi.org/10.6084/m9.figshare.17139512.v1",
+      "Version": "1"
+    },
+    {
+      "DOI": "10.6084/m9.figshare.17139632.v1",
+      "URL": "https://doi.org/10.6084/m9.figshare.17139632.v1",
+      "Version": "1"
+    },
+    {
+      "DOI": "10.6084/m9.figshare.17139635.v1",
+      "URL": "https://doi.org/10.6084/m9.figshare.17139635.v1",
+      "Version": "1"
+    },
+    {
+      "DOI": "10.6084/m9.figshare.17139638.v1",
+      "URL": "https://doi.org/10.6084/m9.figshare.17139638.v1",
+      "Version": "1"
+    },
+    {
+      "DOI": "10.6084/m9.figshare.17139641.v1",
+      "URL": "https://doi.org/10.6084/m9.figshare.17139641.v1",
+      "Version": "1"
+    },
+    {
+      "DOI": "10.6084/m9.figshare.17139644.v1",
+      "URL": "https://doi.org/10.6084/m9.figshare.17139644.v1",
+      "Version": "1"
+    },
+    {
+      "DOI": "10.6084/m9.figshare.17139647.v1",
+      "URL": "https://doi.org/10.6084/m9.figshare.17139647.v1",
+      "Version": "1"
+    },
+    {
+      "DOI": "10.6084/m9.figshare.17139650.v1",
+      "URL": "https://doi.org/10.6084/m9.figshare.17139650.v1",
+      "Version": "1"
+    },
+    {
+      "DOI": "10.6084/m9.figshare.17139662.v1",
+      "URL": "https://doi.org/10.6084/m9.figshare.17139662.v1",
+      "Version": "1"
+    },
+    {
+      "DOI": "10.6084/m9.figshare.17139665.v1",
+      "URL": "https://doi.org/10.6084/m9.figshare.17139665.v1",
+      "Version": "1"
+    },
+    {
+      "DOI": "10.6084/m9.figshare.17139668.v1",
+      "URL": "https://doi.org/10.6084/m9.figshare.17139668.v1",
+      "Version": "1"
+    },
+    {
+      "DOI": "10.6084/m9.figshare.17139671.v1",
+      "URL": "https://doi.org/10.6084/m9.figshare.17139671.v1",
+      "Version": "1"
+    },
+    {
+      "DOI": "10.6084/m9.figshare.17139674.v1",
+      "URL": "https://doi.org/10.6084/m9.figshare.17139674.v1",
+      "Version": "1"
+    },
+    {
+      "DOI": "10.6084/m9.figshare.17139677.v1",
+      "URL": "https://doi.org/10.6084/m9.figshare.17139677.v1",
+      "Version": "1"
+    },
+    {
+      "DOI": "10.6084/m9.figshare.17139680.v1",
+      "URL": "https://doi.org/10.6084/m9.figshare.17139680.v1",
+      "Version": "1"
+    },
+    {
+      "DOI": "10.6084/m9.figshare.17139683.v1",
+      "URL": "https://doi.org/10.6084/m9.figshare.17139683.v1",
+      "Version": "1"
+    },
+    {
+      "DOI": "10.6084/m9.figshare.17139749.v1",
+      "URL": "https://doi.org/10.6084/m9.figshare.17139749.v1",
+      "Version": "1"
+    },
+    {
+      "DOI": "10.6084/m9.figshare.17139752.v1",
+      "URL": "https://doi.org/10.6084/m9.figshare.17139752.v1",
+      "Version": "1"
+    },
+    {
+      "DOI": "10.6084/m9.figshare.17139755.v1",
+      "URL": "https://doi.org/10.6084/m9.figshare.17139755.v1",
+      "Version": "1"
+    },
+    {
+      "DOI": "10.6084/m9.figshare.17139758.v1",
+      "URL": "https://doi.org/10.6084/m9.figshare.17139758.v1",
+      "Version": "1"
+    },
+    {
+      "DOI": "10.6084/m9.figshare.17139761.v1",
+      "URL": "https://doi.org/10.6084/m9.figshare.17139761.v1",
+      "Version": "1"
+    },
+    {
+      "DOI": "10.6084/m9.figshare.17139764.v1",
+      "URL": "https://doi.org/10.6084/m9.figshare.17139764.v1",
+      "Version": "1"
+    },
+    {
+      "DOI": "10.6084/m9.figshare.17139767.v1",
+      "URL": "https://doi.org/10.6084/m9.figshare.17139767.v1",
+      "Version": "1"
+    },
+    {
+      "DOI": "10.6084/m9.figshare.17139770.v1",
+      "URL": "https://doi.org/10.6084/m9.figshare.17139770.v1",
+      "Version": "1"
+    },
+    {
+      "DOI": "10.6084/m9.figshare.17139773.v1",
+      "URL": "https://doi.org/10.6084/m9.figshare.17139773.v1",
+      "Version": "1"
+    },
+    {
+      "DOI": "10.6084/m9.figshare.17139779.v1",
+      "URL": "https://doi.org/10.6084/m9.figshare.17139779.v1",
+      "Version": "1"
+    },
+    {
+      "DOI": "10.6084/m9.figshare.17139782.v1",
+      "URL": "https://doi.org/10.6084/m9.figshare.17139782.v1",
+      "Version": "1"
+    },
+    {
+      "DOI": "10.6084/m9.figshare.17139785.v1",
+      "URL": "https://doi.org/10.6084/m9.figshare.17139785.v1",
+      "Version": "1"
+    },
+    {
+      "DOI": "10.6084/m9.figshare.17139788.v1",
+      "URL": "https://doi.org/10.6084/m9.figshare.17139788.v1",
+      "Version": "1"
+    },
+    {
+      "DOI": "10.6084/m9.figshare.17139794.v1",
+      "URL": "https://doi.org/10.6084/m9.figshare.17139794.v1",
+      "Version": "1"
+    },
+    {
+      "DOI": "10.6084/m9.figshare.17139797.v1",
+      "URL": "https://doi.org/10.6084/m9.figshare.17139797.v1",
+      "Version": "1"
+    },
+    {
+      "DOI": "10.6084/m9.figshare.17139800.v1",
+      "URL": "https://doi.org/10.6084/m9.figshare.17139800.v1",
+      "Version": "1"
+    },
+    {
+      "DOI": "10.6084/m9.figshare.17139803.v1",
+      "URL": "https://doi.org/10.6084/m9.figshare.17139803.v1",
+      "Version": "1"
+    },
+    {
+      "DOI": "10.6084/m9.figshare.17139806.v1",
+      "URL": "https://doi.org/10.6084/m9.figshare.17139806.v1",
+      "Version": "1"
+    },
+    {
+      "DOI": "10.6084/m9.figshare.17139809.v1",
+      "URL": "https://doi.org/10.6084/m9.figshare.17139809.v1",
+      "Version": "1"
+    },
+    {
+      "DOI": "10.6084/m9.figshare.17139812.v1",
+      "URL": "https://doi.org/10.6084/m9.figshare.17139812.v1",
+      "Version": "1"
+    },
+    {
+      "DOI": "10.6084/m9.figshare.17139818.v1",
+      "URL": "https://doi.org/10.6084/m9.figshare.17139818.v1",
+      "Version": "1"
+    },
+    {
+      "DOI": "10.6084/m9.figshare.17139821.v1",
+      "URL": "https://doi.org/10.6084/m9.figshare.17139821.v1",
+      "Version": "1"
+    },
+    {
+      "DOI": "10.6084/m9.figshare.17139824.v1",
+      "URL": "https://doi.org/10.6084/m9.figshare.17139824.v1",
+      "Version": "1"
+    },
+    {
+      "DOI": "10.6084/m9.figshare.17139827.v1",
+      "URL": "https://doi.org/10.6084/m9.figshare.17139827.v1",
+      "Version": "1"
+    },
+    {
+      "DOI": "10.6084/m9.figshare.17139830.v1",
+      "URL": "https://doi.org/10.6084/m9.figshare.17139830.v1",
+      "Version": "1"
+    },
+    {
+      "DOI": "10.6084/m9.figshare.17139833.v1",
+      "URL": "https://doi.org/10.6084/m9.figshare.17139833.v1",
+      "Version": "1"
+    },
+    {
+      "DOI": "10.6084/m9.figshare.17139839.v1",
+      "URL": "https://doi.org/10.6084/m9.figshare.17139839.v1",
+      "Version": "1"
+    },
+    {
+      "DOI": "10.6084/m9.figshare.17139842.v1",
+      "URL": "https://doi.org/10.6084/m9.figshare.17139842.v1",
+      "Version": "1"
+    },
+    {
+      "DOI": "10.6084/m9.figshare.17139845.v1",
+      "URL": "https://doi.org/10.6084/m9.figshare.17139845.v1",
+      "Version": "1"
+    },
+    {
+      "DOI": "10.6084/m9.figshare.17139848.v1",
+      "URL": "https://doi.org/10.6084/m9.figshare.17139848.v1",
+      "Version": "1"
+    },
+    {
+      "DOI": "10.6084/m9.figshare.17139851.v1",
+      "URL": "https://doi.org/10.6084/m9.figshare.17139851.v1",
+      "Version": "1"
+    },
+    {
+      "DOI": "10.6084/m9.figshare.17139854.v1",
+      "URL": "https://doi.org/10.6084/m9.figshare.17139854.v1",
+      "Version": "1"
+    },
+    {
+      "DOI": "10.6084/m9.figshare.17139860.v1",
+      "URL": "https://doi.org/10.6084/m9.figshare.17139860.v1",
+      "Version": "1"
+    },
+    {
+      "DOI": "10.6084/m9.figshare.17139863.v1",
+      "URL": "https://doi.org/10.6084/m9.figshare.17139863.v1",
+      "Version": "1"
+    },
+    {
+      "DOI": "10.6084/m9.figshare.17139866.v1",
+      "URL": "https://doi.org/10.6084/m9.figshare.17139866.v1",
+      "Version": "1"
+    },
+    {
+      "DOI": "10.6084/m9.figshare.17139869.v1",
+      "URL": "https://doi.org/10.6084/m9.figshare.17139869.v1",
+      "Version": "1"
+    },
+    {
+      "DOI": "10.6084/m9.figshare.17139872.v1",
+      "URL": "https://doi.org/10.6084/m9.figshare.17139872.v1",
+      "Version": "1"
+    },
+    {
+      "DOI": "10.6084/m9.figshare.17139878.v1",
+      "URL": "https://doi.org/10.6084/m9.figshare.17139878.v1",
+      "Version": "1"
+    },
+    {
+      "DOI": "10.6084/m9.figshare.17139881.v1",
+      "URL": "https://doi.org/10.6084/m9.figshare.17139881.v1",
+      "Version": "1"
+    },
+    {
+      "DOI": "10.6084/m9.figshare.17139884.v1",
+      "URL": "https://doi.org/10.6084/m9.figshare.17139884.v1",
+      "Version": "1"
+    },
+    {
+      "DOI": "10.6084/m9.figshare.17139887.v1",
+      "URL": "https://doi.org/10.6084/m9.figshare.17139887.v1",
+      "Version": "1"
+    },
+    {
+      "DOI": "10.6084/m9.figshare.17139890.v1",
+      "URL": "https://doi.org/10.6084/m9.figshare.17139890.v1",
+      "Version": "1"
+    },
+    {
+      "DOI": "10.6084/m9.figshare.17139896.v1",
+      "URL": "https://doi.org/10.6084/m9.figshare.17139896.v1",
+      "Version": "1"
+    }
+  ],
+  "Version": "1.0.1"
+}
