@@ -1,6 +1,11 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "Raw EEG from a simultaneous EEG and eye-tracking study of 31 elite athletes and 43 college students during alertness and concentration tasks (eye-tracking files not included)",
+  "description": "Raw scalp EEG from 74 participants (31 elite shooting, archery and modern pentathlon athletes and 43 college students) recorded during an Alertness Behavior Task and a Concentration Cognitive Task. The dataset comprises 148 continuous 64-channel recordings with EOG channels, sampled at 1000 Hz and converted from Curry 8 to BrainVision format without filtering or resampling. It is a BIDS conversion of a figshare collection that originally included simultaneous eye-tracking, which is not part of this deposit.",
+  "methods_description": "EEG was acquired with a Neuroscan SynAmps2 amplifier and Curry 8 software at 1000 Hz with a 64-channel cap, Cz reference, and two bipolar EOG channels. Participants completed a 10-minute Alertness Behavior Task adapted from the Mackworth Clock Test and a 70-90 minute Concentration Cognitive Task. Curry files were converted to BrainVision float32 with MNE-Python and mne-bids.",
+  "license": "CC0-1.0",
+  "dataset_type": "raw",
   "authors": {
     "Yuguo Yu": {},
     "Xinzhen Pei": {},
@@ -18,6 +23,26 @@
     "Ruxue Li": {},
     "Honglin Hu": {}
   },
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "eye tracking"
+    },
+    {
+      "term": "elite athletes"
+    },
+    {
+      "term": "attention"
+    },
+    {
+      "term": "alertness"
+    },
+    {
+      "term": "concentration"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.6084/m9.figshare.c.5740424.v1",
@@ -410,46 +435,23 @@
       "relation_type": "IsDescribedBy"
     }
   ],
-  "title": "Raw EEG from a simultaneous EEG and eye-tracking study of 31 elite athletes and 43 college students during alertness and concentration tasks (eye-tracking files not included)",
-  "license": "CC0-1.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "EEG Dataset",
   "modalities": [
     "eeg"
   ],
-  "resource_type_specific": "EEG Dataset",
   "sizes": [
     "98.72 GB (297 files)"
   ],
   "formats": [
     ".eeg",
+    ".html",
     ".json",
+    ".md",
     ".tsv",
     ".vhdr",
     ".vmrk",
     ".yml"
   ],
-  "description": "Raw scalp EEG from 74 participants (31 elite shooting, archery and modern pentathlon athletes and 43 college students) recorded simultaneously with eye-tracking during an Alertness Behavior Task and a Concentration Cognitive Task. The dataset comprises 148 continuous 64-channel recordings sampled at 1000 Hz with EOG channels, converted from Curry 8 to BrainVision in BIDS format without filtering or resampling. Eye-tracking files from the original collection are not included.",
-  "methods_description": "EEG was acquired with a Neuroscan SynAmps2 amplifier and Curry 8 software at 1000 Hz (24-bit A/D) using a 64-channel cap, with Cz reference and ground midway between Fz and Fpz, plus two bipolar EOG channels. Participants performed a 10-minute Mackworth Clock Test-based Alertness Behavior Task and a 70-90 minute Concentration Cognitive Task. Curry files were converted to float32 BrainVision with MNE-Python and mne-bids.",
-  "keywords": [
-    {
-      "term": "EEG"
-    },
-    {
-      "term": "eye-tracking"
-    },
-    {
-      "term": "elite athletes"
-    },
-    {
-      "term": "attention"
-    },
-    {
-      "term": "alertness"
-    },
-    {
-      "term": "concentration"
-    }
-  ],
-  "source_hash": "6a67292317639858c7fce359252d5279672b028d48d056d94524201891bb27a2"
+  "source_hash": "169b3ca66c71517e2f13186c0d36c8686f4b00ba2189d7f1c9d035fbb7852eca"
 }
