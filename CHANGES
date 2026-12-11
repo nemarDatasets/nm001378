@@ -1,3 +1,6 @@
+1.0.2  2026-12-11
+  - Ensure .gitattributes, LICENSE, and regular-Git NeuralReport QC summary.
+
 1.0.1 2026-12-09
   - added README citation section.
   - generated factual overview section from dataset metadata.
