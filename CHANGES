@@ -1,3 +1,6 @@
+1.0.3 2026-12-16
+  - Added verbatim LICENSE file matching dataset_description.json (CC0-1.0).
+
 1.0.2  2026-12-11
   - Ensure .gitattributes, LICENSE, and regular-Git NeuralReport QC summary.
 
