@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Raw EEG from a simultaneous EEG and eye-tracking study of 31 elite athletes and 43 college students during alertness and concentration tasks (eye-tracking files not included)",
-  "description": "Raw scalp EEG from 74 participants (31 elite shooting, archery and modern pentathlon athletes and 43 college students) recorded simultaneously with eye tracking during an Alertness Behavior Task and a Concentration Cognitive Task. The dataset comprises 148 continuous 64-channel recordings sampled at 1000 Hz, with EOG channels and event markers. It is a BIDS conversion of the original Curry files to BrainVision format, and the eye-tracking files are not included.",
-  "methods_description": "EEG was acquired with a Neuroscan SynAmps2 amplifier and Curry 8.0 at 1000 Hz and 24-bit resolution, using a 64-channel cap referenced to Cz, with ground midway between Fz and Fpz and two bipolar EOG channels. Each participant completed a 10-minute Alertness Behavior Task adapted from the Mackworth Clock Test and a 70-90 minute Concentration Cognitive Task. Recordings were converted from Curry to BrainVision float32 without filtering, resampling or re-referencing.",
+  "description": "Raw scalp EEG from a simultaneous EEG and eye-tracking study of 74 participants (31 elite shooting, archery and modern pentathlon athletes and 43 college students) performing an Alertness Behavior Task and a Concentration Cognitive Task. The dataset contains 148 continuous 64-channel recordings at 1000 Hz with EOG channels and event markers, converted from Curry 8 to BrainVision in BIDS format without filtering or resampling. The eye-tracking recordings of the original collection are not included.",
+  "methods_description": "EEG was acquired with a Neuroscan SynAmps2 amplifier and Curry 8.0 software at 1000 Hz and 24-bit resolution, using a 64-channel cap referenced to Cz, with ground midway between Fz and Fpz and two bipolar EOG channels. Each participant completed the Alertness Behavior Task (10 min, adapted from the Mackworth Clock Test) and the Concentration Cognitive Task (70-90 min, with multiple segments marked by events).",
   "license": "CC0-1.0",
   "dataset_type": "raw",
   "authors": {
@@ -457,5 +457,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "d9016ebfd945f8d73c3ae4f49d91feabf4dfcebb6725ef7fe14330c6a85a64ae"
+  "source_hash": "d305696c3584ddaf25c3c663d8ecff3540bfa80fd11aaa6f660815f3badc0d61"
 }
